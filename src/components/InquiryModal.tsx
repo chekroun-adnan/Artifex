@@ -182,7 +182,7 @@ export const InquiryModal: React.FC<InquiryModalProps> = ({
                   rel="noreferrer"
                   className="whitespace-nowrap hover:text-[#111111]"
                 >
-                  WhatsApp : 0602445081
+                  WhatsApp : +212 6 02 44 50 81
                 </a>
                 <div className="flex items-center gap-3">
                   <a
@@ -232,7 +232,7 @@ export const InquiryModal: React.FC<InquiryModalProps> = ({
                     rel="noreferrer"
                     className="font-semibold underline decoration-[#1A1A1A]/25 underline-offset-2"
                   >
-                    0602445081
+                    +212 6 02 44 50 81
                   </a>
                 </p>
               </div>

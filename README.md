@@ -66,5 +66,5 @@ The repository includes a `vercel.json` configured for Vite (`npm run build` out
 
 - **Demo suites, pricing & menu items**: Edit `RIAD_DEMO` and `RESTAURANT_DEMO` in `src/data/demoData.ts`.
 - **Preview photography**: Replace `public/images/riad-suite-ambre.jpg` and `public/images/cafe-atlas-table.jpg` with your own assets. Each simulator keeps a styled fallback if an image fails to load.
-- **Contact details**: WhatsApp (`0602445081` / `https://wa.me/212602445081`), email (`artifex.marrakech@gmail.com`), and Instagram (`@artifex.marrakech`) appear in `src/App.tsx`, `src/components/Header.tsx`, `src/components/InquiryModal.tsx`, and `src/components/Footer.tsx`.
+- **Contact details**: WhatsApp (`+212 6 02 44 50 81` / `https://wa.me/212602445081`), email (`artifex.marrakech@gmail.com`), and Instagram (`@artifex.marrakech`) appear in `src/App.tsx`, `src/components/Header.tsx`, `src/components/InquiryModal.tsx`, and `src/components/Footer.tsx`.
 - **Form submissions**: Currently, `InquiryModal.tsx` and the test booking drawer in `RiadSimulator.tsx` display an in-app confirmation state. Connect them to a form endpoint (such as Formspree, Resend, or a custom API route) if you want submissions delivered automatically by email.

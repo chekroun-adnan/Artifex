@@ -19,7 +19,7 @@ export const RIAD_DEMO = {
   location: 'Médina de Marrakech',
   datesLabel: '18 — 22 Oct.',
   nights: 4,
-  guestsLabel: '2 Voyageurs',
+  guestsLabel: '2 Adultes',
   includedBadge: 'Petit-déjeuner inclus',
   transferBadge: 'Transfert aéroport offert',
   suites: [
@@ -31,7 +31,7 @@ export const RIAD_DEMO = {
       otaRate: 2290,
       commissionLabel: '+23% COMMISSION ÉVITÉE',
       perks: ['Petit-déjeuner inclus', 'Transfert aéroport offert', 'Annulation flexible 48h'],
-      capacity: '2 Voyageurs',
+      capacity: '2 Adultes',
       surface: '42 m²',
     },
     {
@@ -42,7 +42,7 @@ export const RIAD_DEMO = {
       otaRate: 2650,
       commissionLabel: '+23% COMMISSION ÉVITÉE',
       perks: ['Petit-déjeuner inclus', 'Transfert aéroport offert', 'Thé d’accueil sur terrasse'],
-      capacity: '2 Voyageurs',
+      capacity: '2 Adultes',
       surface: '50 m²',
     },
   ] as RiadSuiteOption[],

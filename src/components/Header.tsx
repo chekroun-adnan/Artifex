@@ -102,7 +102,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenInquiry }) => {
                   >
                     <span className="inline-flex items-center gap-2 min-w-0">
                       <MessageCircle className="w-3.5 h-3.5 text-[#C66B4E] shrink-0" />
-                      <span className="whitespace-nowrap">0602445081</span>
+                      <span className="whitespace-nowrap">+212 6 02 44 50 81</span>
                     </span>
                     <span className="text-[11px] text-[#E8A088] font-medium shrink-0">WhatsApp</span>
                   </a>

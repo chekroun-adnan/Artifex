@@ -142,7 +142,7 @@ export function App() {
                     <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />
                     <span>
                       Demander un aperçu sur WhatsApp{' '}
-                      <span className="whitespace-nowrap">(0602445081)</span>
+                      <span className="whitespace-nowrap">(+212 6 02 44 50 81)</span>
                     </span>
                   </button>
 
@@ -154,7 +154,7 @@ export function App() {
                       className="inline-flex items-center gap-1.5 hover:text-[#111111] underline decoration-[#1A1A1A]/25 underline-offset-4 transition-colors whitespace-nowrap"
                     >
                       <MessageCircle className="w-3.5 h-3.5 text-[#C66B4E]" />
-                      <span>0602445081</span>
+                      <span>+212 6 02 44 50 81</span>
                     </a>
                     <span className="text-[#1A1A1A]/25" aria-hidden="true">
                       ·

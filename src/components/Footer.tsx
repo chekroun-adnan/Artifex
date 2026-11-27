@@ -23,7 +23,7 @@ export const Footer: React.FC = () => {
               className="inline-flex items-center gap-2 text-[#E8E4DC]/85 hover:text-white transition-colors whitespace-nowrap"
             >
               <MessageCircle className="w-4 h-4 text-[#C66B4E] shrink-0" />
-              <span>0602445081</span>
+              <span>+212 6 02 44 50 81</span>
             </a>
             <a
               href="mailto:artifex.marrakech@gmail.com"
